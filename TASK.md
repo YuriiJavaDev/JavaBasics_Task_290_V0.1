@@ -7,7 +7,7 @@
 #### - In your main method, create a variable of type Parent, but assign it an instance of the Child class (that is, Parent person = new Child();). Then call the greet() method through this person variable. Consider what output you expect to see. Your program should print "Hello from Child," demonstrating that the more specific behavior of the child takes precedence.
 
 ```java
-public class Solution {
+public class FamilyLauncherApp {
     
 public static void main(String[] args) {
     // Polymorphism: a variable of type Parent refers to an object of type Child
